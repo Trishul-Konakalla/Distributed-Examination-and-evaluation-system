@@ -1,28 +1,23 @@
+# Java build files
+**/target/
 
-# IDE files
+# Node dependencies
+**/node_modules/
+
+# Eclipse workspace
 .metadata/
 **/.metadata/
+
+# IDE files
 .idea/
 .vscode/
+*.iml
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-
-# Environment variables
+# Environment files
 .env
 .env.*
 !.env.example
 
-# Build output
-dist/
-build/
-target/
-
-# Logs
-*.log
-
 # OS files
-Thumbs.db
 .DS_Store
+Thumbs.db
