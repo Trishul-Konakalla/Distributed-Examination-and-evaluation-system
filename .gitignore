@@ -1,0 +1,28 @@
+
+# IDE files
+.metadata/
+**/.metadata/
+.idea/
+.vscode/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+target/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
