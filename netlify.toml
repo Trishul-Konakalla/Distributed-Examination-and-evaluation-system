@@ -1,0 +1,19 @@
+# The deployable site is the Create React App in frontend/.
+# The Spring Boot services in backend/ are not built or deployed by Netlify.
+[build]
+  base = "frontend"
+  # Install from the lockfile if dependencies aren't already present (some deploy
+  # flows run the build command without an install step).
+  # CI=false: Netlify sets CI=true, which makes react-scripts treat ESLint
+  # warnings as errors. The app currently has lint warnings (no errors).
+  command = "(test -x node_modules/.bin/react-scripts || npm ci --no-audit --no-fund) && CI=false npm run build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Client-side routing (react-router BrowserRouter): serve index.html for app routes.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
